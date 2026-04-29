@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128134059419",
+    "project_id": "finance-manager-b743c",
+    "storage_bucket": "finance-manager-b743c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128134059419:android:4ece038fc546d2fd553d3e",
+        "android_client_info": {
+          "package_name": "com.example.financemanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAsdgQrK5TlZAuxzN02zaKj5P9QvjCcxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
